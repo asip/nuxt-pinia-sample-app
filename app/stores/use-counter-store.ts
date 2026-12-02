@@ -1,7 +1,8 @@
 import { defineStore } from "pinia";
 
 export const useCounterStore = defineStore(
-  "counter", () => {
+  "counter",
+  () => {
     const count = ref(0);
     function increment() {
       count.value++;
@@ -16,9 +17,9 @@ export const useCounterStore = defineStore(
   {
     persist: {
       // When saving to session storage (セッションストレージに保存する場合)
-      storage: piniaPluginPersistedstate.sessionStorage()
+      storage: piniaPluginPersistedstate.sessionStorage(),
       // When saving to cookie (クッキーに保存する場合)
       // storage: piniaPluginPersistedstate.cookies,
-    }
-  }
+    },
+  },
 );

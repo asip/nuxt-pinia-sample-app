@@ -1,10 +1,10 @@
-import { defineVitestConfig } from '@nuxt/test-utils/config'
+import { defineVitestConfig } from "@nuxt/test-utils/config";
 
 export default defineVitestConfig({
   // any custom Vitest config you require
   test: {
-    environment: 'nuxt',
-    dir: 'tests',
-    env: {}
-  }
-})
+    environment: "nuxt",
+    dir: "tests",
+    env: {},
+  },
+});

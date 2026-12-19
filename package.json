@@ -26,7 +26,7 @@
     "oxlint": "^1.98.0",
     "pinia": "4.1.1",
     "pinia-plugin-persistedstate": "4.7.1",
-    "playwright-core": "^1.66.0",
+    "playwright-core": "^1.66.1",
     "vitest": "^5.1.2",
     "vuetify": "4.4.1",
     "vuetify-nuxt-module": "1.0.0-rc.9"
